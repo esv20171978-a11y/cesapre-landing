@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="CESAPRE — Plataforma peruana para que docentes de Educación Inicial generen material educativo alineado al Currículo Nacional del MINEDU." />
+
+  <title>CESAPRE — Material educativo para docentes de Inicial</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ENCABEZADO -->
+  <header class="hero">
+    <div class="container">
+      <div class="logo-badge">CESAPRE</div>
+      <h1>Material educativo para docentes de Educación Inicial, alineado al Currículo Nacional</h1>
+      <p class="hero-sub">Sesiones de aprendizaje, fichas de evaluación y listas de cotejo alineadas al Currículo Nacional del MINEDU, en minutos.</p>
+      <a href="#proximamente" class="btn-primary">Quiero saber más</a>
+    </div>
+  </header>
+
+  <!-- QUÉ ES CESAPRE -->
+  <section class="section section-light" id="que-es">
+    <div class="container">
+      <h2>¿Qué es CESAPRE?</h2>
+      <p class="section-text">
+        CESAPRE es una plataforma web peruana diseñada especialmente para docentes de Educación Inicial.
+        Te ayuda a crear material pedagógico de calidad —alineado al Currículo Nacional del MINEDU—
+        de forma rápida y sencilla.
+      </p>
+      <p class="section-text">
+        Solo cargas saldo, describes lo que necesitas y la plataforma genera el material listo para usar con tus niños de 3, 4, 5 años y multigrado.
+        Menos tiempo planificando, más tiempo enseñando.
+      </p>
+    </div>
+  </section>
+
+  <!-- QUÉ PODRÁS GENERAR -->
+  <section class="section section-warm" id="que-generas">
+    <div class="container">
+      <h2>¿Qué podrás generar?</h2>
+      <p class="section-intro">Material pedagógico completo, adaptado al nivel inicial y al currículo oficial.</p>
+      <div class="cards">
+
+        <div class="card">
+          <div class="card-icon">📝</div>
+          <h3>Sesiones de aprendizaje</h3>
+          <p>Planificaciones completas con propósito, secuencia didáctica, estrategias y recursos, alineadas a las competencias y desempeños del MINEDU.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">📋</div>
+          <h3>Fichas de evaluación</h3>
+          <p>Instrumentos de evaluación formativa y sumativa adaptados a los aprendizajes esperados para el nivel inicial, listos para imprimir o compartir.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">✅</div>
+          <h3>Listas de cotejo</h3>
+          <p>Herramientas de registro de observación por competencia y desempeño, para hacer el seguimiento individual de cada estudiante de tu aula.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PRÓXIMAMENTE -->
+  <section class="section section-accent" id="proximamente">
+    <div class="container">
+      <div class="prox-badge">Próximamente</div>
+      <h2>La plataforma estará disponible muy pronto</h2>
+      <p class="section-text">
+        Estamos trabajando para lanzar CESAPRE y poner esta herramienta en manos de docentes peruanas de Educación Inicial.
+        Si quieres ser de las primeras en probarla, déjanos tu correo y te avisamos en cuanto abramos.
+      </p>
+      <form class="waitlist-form" id="waitlistForm" novalidate>
+        <label for="email" class="sr-only">Correo electrónico</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="tucorreo@ejemplo.com"
+          required
+          autocomplete="email"
+        />
+        <button type="submit" class="btn-primary">Avísame cuando esté lista</button>
+      </form>
+      <p class="form-note" id="formMsg" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="footer">
+    <div class="container">
+      <span class="footer-logo">CESAPRE</span>
+      <span class="footer-sep">·</span>
+      <span>© 2026 — Todos los derechos reservados</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
